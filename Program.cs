@@ -4,6 +4,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("안녕하세요! C#");
+        Console.WriteLine("새로운 커밋 푸시");
     }
 }
